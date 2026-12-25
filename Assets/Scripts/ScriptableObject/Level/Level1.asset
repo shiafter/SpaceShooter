@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86c005492f753744db03e8a89c481f40, type: 3}
+  m_Name: Level1
+  m_EditorClassIdentifier: 
+  levelNumber: 1
+  targetObstacles: 30
+  spawnInterval: 2
+  obstacleSpeedMultiplier: 1
+  obstacleSizeList:
+  - type: 0
+    size: 0
+    spawnWeight: 40
+    obstaclePrefabs:
+    - {fileID: 5191407902095473572, guid: 06d1435e3ac1f3240a43f1229f7d9e0d, type: 3}
+    - {fileID: 7669038386990382351, guid: a9c6429992d77cd43b4b99c78f37e640, type: 3}
+    - {fileID: 4379677979445166525, guid: 32a2c9401fac36642a0ff29b3d9564e1, type: 3}
+    - {fileID: 5421495947078522902, guid: 3335939795bb8984e888c023eb9c78b9, type: 3}
+  - type: 0
+    size: 1
+    spawnWeight: 40
+    obstaclePrefabs:
+    - {fileID: 8770713307270425976, guid: ca13b6bcb5a5c9444b68d8f6751a0b54, type: 3}
+    - {fileID: 1933057640564369833, guid: b285740843181874e856711ed7888c09, type: 3}
+    - {fileID: 4302863417304080943, guid: 55eea2ae003704e4b842f275a08169b0, type: 3}
+    - {fileID: 8977563226456212454, guid: 3705eb4ff586cb2449d07ecc94dfd10e, type: 3}
+  - type: 0
+    size: 2
+    spawnWeight: 20
+    obstaclePrefabs:
+    - {fileID: 2446833275110500835, guid: 8edd530c5124ca249b3c7f5dc5f3a40a, type: 3}
+    - {fileID: 1272145524105258595, guid: 1007299e5fddb9c4399815e26f527daf, type: 3}
+    - {fileID: 5183778169656792171, guid: 8ad950a6febaaea4eb6ab0efb066e3e2, type: 3}
+    - {fileID: 7104246434961297837, guid: 974b4c1fa46dc8546aa0c62b96a8c0dc, type: 3}
+  bossPrefab: {fileID: 6522095399040326514, guid: ecdc03c6e795b4a459f6ea86fcc18599, type: 3}
+  bossData: {fileID: 11400000, guid: 25fc2fba613a64346804bf89e65b24d7, type: 2}

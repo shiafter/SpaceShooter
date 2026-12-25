@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7e1da1f04a31e204da9aff639625b98e, type: 3}
+  m_Name: LV4_ShieldCrab
+  m_EditorClassIdentifier: 
+  bossName: Shield Crab
+  maxHealth: 75
+  coinReward: 200
+  phase1: {fileID: 21300000, guid: 598fcb21acf8fe946b1084babc8258b4, type: 3}
+  phase1Hit: {fileID: 21300000, guid: dad19b40b8438184a8f18ac3513f1d86, type: 3}
+  phase2: {fileID: 21300000, guid: 8a7112e6dac78a54aa285c1d14e41d4b, type: 3}
+  phase2Hit: {fileID: 21300000, guid: dad19b40b8438184a8f18ac3513f1d86, type: 3}
+  deathEffect: {fileID: 4066405612218256916, guid: b1f8bbe55b829b54d9cf6967508caffe, type: 3}
+  deathDuration: 3
+  enterSpeed: 2
+  moveStyle: 1
+  moveSpeed: 1
+  moveRange: 1
+  hasPhase2: 1
+  phase2Threshold: 0.5
+  enrageThreshold: 0.4
+  escalationMultiplier: 1.3
+  transitionDuration: 1
+  phase1Attacks:
+  - label: 
+    pattern: 1
+    bullet: {fileID: 11400000, guid: 1cbdce0357aafb14d8fb7dfc51a7f77d, type: 2}
+    bulletPrefab: {fileID: 9035327430104545827, guid: 0ee4714ea01c7684694b3220cb8fc093, type: 3}
+    count: 3
+    spreadAngle: 60
+    shotDelay: 0
+    telegraphPrefab: {fileID: 0}
+    telegraphTime: 0
+    laserDuration: 0
+    cooldown: 2
+  phase2Attacks:
+  - label: 
+    pattern: 1
+    bullet: {fileID: 11400000, guid: 1cbdce0357aafb14d8fb7dfc51a7f77d, type: 2}
+    bulletPrefab: {fileID: 9035327430104545827, guid: 0ee4714ea01c7684694b3220cb8fc093, type: 3}
+    count: 3
+    spreadAngle: 45
+    shotDelay: 0
+    telegraphPrefab: {fileID: 0}
+    telegraphTime: 0
+    laserDuration: 0
+    cooldown: 2

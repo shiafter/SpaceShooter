@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7e1da1f04a31e204da9aff639625b98e, type: 3}
+  m_Name: Lv2_TwinFang
+  m_EditorClassIdentifier: 
+  bossName: TwinFang
+  maxHealth: 50
+  coinReward: 100
+  phase1: {fileID: 21300000, guid: 9ec71a667d25cf7489cae2b482959d98, type: 3}
+  phase1Hit: {fileID: 21300000, guid: 41fb3667d91952f47bc7521bbc3c4b3a, type: 3}
+  phase2: {fileID: 21300000, guid: 4dcefbe0357ce4f4699e53697f933888, type: 3}
+  phase2Hit: {fileID: 21300000, guid: 41fb3667d91952f47bc7521bbc3c4b3a, type: 3}
+  deathEffect: {fileID: 4066405612218256916, guid: b1f8bbe55b829b54d9cf6967508caffe, type: 3}
+  deathDuration: 3
+  enterSpeed: 2
+  moveStyle: 1
+  moveSpeed: 1
+  moveRange: 1
+  hasPhase2: 1
+  phase2Threshold: 0.5
+  enrageThreshold: 0.4
+  escalationMultiplier: 1.3
+  transitionDuration: 1.5
+  phase1Attacks:
+  - label: Shoot
+    pattern: 0
+    bullet: {fileID: 11400000, guid: 1cbdce0357aafb14d8fb7dfc51a7f77d, type: 2}
+    bulletPrefab: {fileID: 9035327430104545827, guid: 0ee4714ea01c7684694b3220cb8fc093, type: 3}
+    count: 3
+    spreadAngle: 0
+    shotDelay: 0.5
+    telegraphPrefab: {fileID: 0}
+    telegraphTime: 0
+    laserDuration: 0
+    cooldown: 1.5
+  phase2Attacks:
+  - label: 
+    pattern: 0
+    bullet: {fileID: 11400000, guid: 1cbdce0357aafb14d8fb7dfc51a7f77d, type: 2}
+    bulletPrefab: {fileID: 9035327430104545827, guid: 0ee4714ea01c7684694b3220cb8fc093, type: 3}
+    count: 5
+    spreadAngle: 0
+    shotDelay: 0.3
+    telegraphPrefab: {fileID: 0}
+    telegraphTime: 0
+    laserDuration: 0
+    cooldown: 1.5

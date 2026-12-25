@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7e1da1f04a31e204da9aff639625b98e, type: 3}
+  m_Name: Lv9_Urchin
+  m_EditorClassIdentifier: 
+  bossName: Urchin
+  maxHealth: 150
+  coinReward: 400
+  phase1: {fileID: 21300000, guid: da74c1ee83a7b534ca244bc2e14ee635, type: 3}
+  phase1Hit: {fileID: 21300000, guid: 6a5eceaf5b621634eaf423bb57805414, type: 3}
+  phase2: {fileID: 21300000, guid: 4842e93c20f38304793715220e4f5b09, type: 3}
+  phase2Hit: {fileID: 21300000, guid: 6a5eceaf5b621634eaf423bb57805414, type: 3}
+  deathEffect: {fileID: 4066405612218256916, guid: b1f8bbe55b829b54d9cf6967508caffe, type: 3}
+  deathDuration: 3
+  enterSpeed: 2
+  moveStyle: 1
+  moveSpeed: 1
+  moveRange: 1
+  hasPhase2: 1
+  phase2Threshold: 0.5
+  enrageThreshold: 0.4
+  escalationMultiplier: 1.3
+  transitionDuration: 1
+  phase1Attacks:
+  - label: 
+    pattern: 2
+    bullet: {fileID: 11400000, guid: 1cbdce0357aafb14d8fb7dfc51a7f77d, type: 2}
+    bulletPrefab: {fileID: 9035327430104545827, guid: 0ee4714ea01c7684694b3220cb8fc093, type: 3}
+    count: 10
+    spreadAngle: 0
+    shotDelay: 0
+    telegraphPrefab: {fileID: 0}
+    telegraphTime: 0
+    laserDuration: 0
+    cooldown: 1.2
+  phase2Attacks:
+  - label: 
+    pattern: 2
+    bullet: {fileID: 11400000, guid: 1cbdce0357aafb14d8fb7dfc51a7f77d, type: 2}
+    bulletPrefab: {fileID: 9035327430104545827, guid: 0ee4714ea01c7684694b3220cb8fc093, type: 3}
+    count: 15
+    spreadAngle: 0
+    shotDelay: 0
+    telegraphPrefab: {fileID: 0}
+    telegraphTime: 0
+    laserDuration: 0
+    cooldown: 1

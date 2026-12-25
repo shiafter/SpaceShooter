@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1f2c644e8b0f2643b4cf9bf3352719a, type: 3}
+  m_Name: StarterShipA
+  m_EditorClassIdentifier: 
+  planeID: 1
+  planeName: StarShip A
+  planeImage: {fileID: 21300000, guid: 71f5aa5d9824ce94e8651511cd1fbebb, type: 3}
+  shipUpgradeCost: bc020000dc050000
+  speedPerLevel:
+  - 15
+  - 20
+  - 0
+  baseDurability: 15
+  durabilityPerUpgrade: 2
+  maxDurabilityPerLevel: 140000001e00000028000000
+  durabilityUpgradeCost:
+    baseCost: 100
+    multiplier: 1.5
+  baseAtkSpeed: 1.5
+  atkSpeedPerUpgrade: 0.2
+  maxAttackSpeedPerLevel:
+  - 3
+  - 5
+  - 7
+  attackSpeedUpgradeCost:
+    baseCost: 100
+    multiplier: 1.5
+  bulletData: {fileID: 11400000, guid: bdf76c606239c6848b0e2d7d0e284057, type: 2}
+  maxDamagePerLevel: 03000000050000000a000000
+  damageUpgradeCost:
+    baseCost: 100
+    multiplier: 1.5
+  boostTime: 5
+  boostRechargeTime: 15
+  boostMultiplier: 2
+  lv1PlanePrefab: {fileID: 7276729755644266494, guid: edf6f2301e05ca2479984b558d96a53b, type: 3}
+  lv2PlanePrefab: {fileID: 5271737706190322100, guid: f9493eb78149d9645821be2d0f03ddd8, type: 3}
+  lv3PlanePrefab: {fileID: 3949113938226739140, guid: 8d6575f18c21ae746b1a22e556c9f638, type: 3}

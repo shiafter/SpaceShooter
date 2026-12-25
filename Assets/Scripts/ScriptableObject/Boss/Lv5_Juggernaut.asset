@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7e1da1f04a31e204da9aff639625b98e, type: 3}
+  m_Name: Lv5_Juggernaut
+  m_EditorClassIdentifier: 
+  bossName: Juggernaut
+  maxHealth: 100
+  coinReward: 300
+  phase1: {fileID: 21300000, guid: 4a2a1276c682a8b4ab11663c7abb717d, type: 3}
+  phase1Hit: {fileID: 21300000, guid: a6ef41783154901419975ef4c970c80f, type: 3}
+  phase2: {fileID: 21300000, guid: b6ea47fa2ab3641448026dde8db91811, type: 3}
+  phase2Hit: {fileID: 21300000, guid: 55398dcf82097b04192e7b3de6a4072f, type: 3}
+  deathEffect: {fileID: 4066405612218256916, guid: b1f8bbe55b829b54d9cf6967508caffe, type: 3}
+  deathDuration: 3
+  enterSpeed: 2
+  moveStyle: 1
+  moveSpeed: 1
+  moveRange: 1
+  hasPhase2: 1
+  phase2Threshold: 0.5
+  enrageThreshold: 0.4
+  escalationMultiplier: 1.3
+  transitionDuration: 1
+  phase1Attacks:
+  - label: laser
+    pattern: 4
+    bullet: {fileID: 11400000, guid: 656460d8f52873b41872ac77a58bf885, type: 2}
+    bulletPrefab: {fileID: 3843466900296619269, guid: 0bff6278d32007645875eaa8bf13ea73, type: 3}
+    count: 0
+    spreadAngle: 0
+    shotDelay: 0
+    telegraphPrefab: {fileID: 3745812623003694344, guid: 4d0037e46dbd3d04f803a0eb22e01466, type: 3}
+    telegraphTime: 0.3
+    laserDuration: 1
+    cooldown: 3
+  phase2Attacks:
+  - label: 
+    pattern: 4
+    bullet: {fileID: 11400000, guid: 656460d8f52873b41872ac77a58bf885, type: 2}
+    bulletPrefab: {fileID: 3843466900296619269, guid: 0bff6278d32007645875eaa8bf13ea73, type: 3}
+    count: 0
+    spreadAngle: 0
+    shotDelay: 0
+    telegraphPrefab: {fileID: 3745812623003694344, guid: 4d0037e46dbd3d04f803a0eb22e01466, type: 3}
+    telegraphTime: 0.3
+    laserDuration: 1.5
+    cooldown: 3
